@@ -1,0 +1,307 @@
+@charset "UTF-8";
+@import "https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap";
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+/* Header */
+/* Barre de navigation */
+/* Liens du menu */
+/* Icône hamburger */
+/* Main */
+/* Footer */
+/* Responsive Web Design */
+body {
+  background-image: url("../img/background-1794077.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 0;
+  font-family: "Sen", sans-serif;
+  overflow-x: hidden;
+}
+
+h3 {
+  color: #333;
+}
+
+p {
+  color: white;
+}
+
+header {
+  min-height: 90vh;
+}
+
+nav.navbar-fixed {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #333;
+  color: white;
+  padding: 15px 20px;
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%);
+  width: 80%;
+  z-index: 1000;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+nav .navbar-fixed__container {
+  margin: 0 auto;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+}
+nav .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+nav ul.list-unstyled {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+nav ul.list-unstyled li {
+  margin-left: 20px;
+}
+nav ul.list-unstyled li a {
+  color: white;
+  text-decoration: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+section.title {
+  position: relative;
+  top: px;
+}
+section.title img.profile {
+  display: block;
+  margin: 0 auto;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+}
+section.title .title-name {
+  text-align: center;
+}
+section.title .title-name h1 {
+  color: #333;
+  font-size: 7em;
+  font-family: "Noto Sans", sans-serif;
+  margin: 0 0 20px 0;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+section.title .title-name h2 {
+  color: #333;
+  font-size: 1.9em;
+}
+section.title .title-name span.ligne {
+  color: white;
+  font-size: 1.9em;
+  display: block;
+  height: 2px;
+  background-color: #333;
+  width: 20%;
+  margin: 20px auto;
+}
+section.title .title-name button {
+  background-color: white;
+  border: none;
+  font-size: 3em;
+  margin: 12px;
+}
+section.title .title-name button a {
+  color: #333;
+  text-decoration: none;
+}
+section.title .title-name button:hover {
+  background-color: #333;
+  border-radius: 8px;
+}
+section.title .title-name button:hover i.fa-eye, section.title .title-name button:hover a {
+  color: white;
+}
+section.title .title-name button a.title-name__link {
+  font-size: 30px;
+  vertical-align: middle;
+  margin-right: 10px;
+  padding-bottom: 14px;
+}
+
+main {
+  min-height: 100vh;
+}
+
+section {
+  padding: 100px 0;
+}
+
+fieldset {
+  margin: 0 auto;
+  width: 80%;
+  padding: 20px;
+  border: 5px solid #333;
+  border-radius: 10px;
+}
+
+legend {
+  background-color: #333;
+  color: white;
+  font-size: 3em;
+  border-radius: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+#portfolio {
+  margin-top: 140px;
+}
+#portfolio h3 {
+  color: #333;
+}
+#portfolio ul.hover_block {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-evenly;
+}
+#portfolio ul.hover_block li {
+  float: left;
+  background-color: whitesmoke;
+  padding: 25px;
+  margin: 20px;
+  position: relative;
+  list-style: none;
+}
+#portfolio ul.hover_block li a {
+  display: block;
+  position: relative;
+  height: 310px;
+  width: 400px;
+  overflow: hidden;
+  color: #333;
+  text-decoration: none;
+}
+#portfolio ul.hover_block li img {
+  height: 310px;
+  width: 400px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 0;
+}
+
+article {
+  width: 300px;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 20px;
+}
+article p {
+  color: #333;
+}
+
+footer {
+  background-color: #333;
+  padding: 20px;
+  width: 80%;
+  margin: 0 auto;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+footer p {
+  text-align: center;
+  padding: 10px;
+}
+
+.social-network {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.social-network a {
+  text-decoration: none;
+  font-size: 3em;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-position: left;
+  }
+
+  header {
+    min-height: 0vh;
+  }
+
+  nav.navbar-fixed {
+    width: 100%;
+  }
+
+  nav ul.list-unstyled {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #333;
+    flex-direction: column;
+    width: 100%;
+    display: none;
+  }
+  nav ul.list-unstyled li {
+    margin: 15px 0;
+    text-align: center;
+  }
+  nav ul.list-unstyled.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  section.title {
+    top: 160px;
+  }
+
+  h1 {
+    font-size: 3em;
+  }
+
+  #portfolio {
+    font-size: 1em;
+  }
+
+  #aboutme {
+    font-size: 1em;
+  }
+
+  #contact {
+    font-size: 1em;
+  }
+
+  fieldset {
+    width: 95%;
+    padding: 15px;
+    max-width: 100%;
+    border: none;
+  }
+
+  footer {
+    width: 100%;
+    border: none;
+  }
+  footer .social-network {
+    justify-content: center;
+  }
+}

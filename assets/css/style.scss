@@ -1,0 +1,454 @@
+﻿$color_1: white;
+$color_2: #333;
+$font-family_1: 'Sen',
+sans-serif;
+$background-color_1: white;
+$background-color_2: #333;
+$background-color_3: whitesmoke;
+
+@import "https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Header */
+/* Barre de navigation */
+/* Liens du menu */
+/* Icône hamburger */
+/* Main */
+/* Footer */
+/* Responsive Web Design */
+body {
+	background-image: url('../img/background-1794077.jpg');
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	margin: 0;
+	font-family: $font-family_1;
+	overflow-x: hidden;
+}
+
+h3 {
+	color: $color_2;
+}
+
+p {
+	color: $color_1;
+}
+
+header {
+	min-height: 90vh;
+}
+
+nav.navbar-fixed {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: #333;
+	color: $color_1;
+	padding: 15px 20px;
+	position: fixed;
+	top: 0;
+	left: 50%;
+	transform: translate(-50%);
+	width: 80%;
+	z-index: 1000;
+	border-bottom-left-radius: 10px;
+	border-bottom-right-radius: 10px;
+}
+
+nav {
+	.navbar-fixed__container {
+		margin: 0 auto;
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+	}
+
+	.logo {
+		font-size: 20px;
+		font-weight: bold;
+	}
+
+	ul.list-unstyled {
+		list-style: none;
+		display: flex;
+		align-items: center;
+		margin: 0;
+		padding: 0;
+
+		li {
+			margin-left: 20px;
+
+			a {
+				color: $color_1;
+				text-decoration: none;
+			}
+		}
+	}
+}
+
+.hamburger {
+	display: none;
+	font-size: 24px;
+	cursor: pointer;
+}
+
+section.title {
+	position: relative;
+	top: 150px;
+
+	img.profile {
+		display: block;
+		margin: 0 auto;
+		width: 200px;
+		height: 200px;
+		border-radius: 50%;
+		border: 5px solid $color_1;
+		box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+	}
+
+	.title-name {
+		text-align: center;
+
+		h1 {
+			// text-align: center;
+			color: $color_2;
+			font-size: 7em;
+			font-family: "Noto Sans", sans-serif;
+
+			margin: 0 0 20px 0;
+			font-weight: 800;
+			text-transform: capitalize;
+		}
+
+		h2 {
+			// text-align: center;
+			color: $color_2;
+			font-size: 1.9em;
+		}
+
+		span.ligne {
+			// text-align: center;
+			color: $color_1;
+			font-size: 1.9em;
+			display: block;
+			height: 2px;
+			background-color: $background-color_2;
+			width: 20%;
+			margin: 20px auto;
+		}
+
+		button {
+			background-color: $color_1;
+			border: none;
+			font-size: 3em;
+			margin: 12px;
+
+			a {
+				color: $color_2;
+				text-decoration: none;
+			}
+		}
+
+		button:hover {
+			background-color: $background-color_2;
+			border-radius: 8px;
+
+			i.fa-eye,
+			a {
+				color: $color_1;
+			}
+		}
+
+		button a.title-name__link {
+			font-size: 30px;
+			vertical-align: middle;
+			margin-right: 10px;
+			padding-bottom: 14px;
+		}
+	}
+}
+
+
+main {
+	min-height: 100vh;
+	margin-bottom: 50px;
+}
+
+section {
+	padding: 100px 0;
+}
+
+fieldset {
+	margin: 0 auto;
+	width: 80%;
+	padding: 20px;
+	border: 5px solid $color_2;
+	border-radius: 10px;
+}
+
+legend {
+	background-color: $background-color_2;
+	color: $color_1;
+	font-size: 3em;
+	border-radius: 10px;
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+#portfolio {
+	margin-top: 50px;
+
+	h3 {
+		color: $color_2;
+	}
+
+	ul.hover_block {
+		display: flex;
+		flex-flow: row wrap;
+		justify-content: space-evenly;
+
+		li {
+			float: left;
+			background-color: $background-color_3;
+			padding: 25px;
+			margin: 20px;
+			position: relative;
+			list-style: none;
+
+			img {
+				height: 310px;
+				width: 400px;
+				position: absolute;
+				top: 0;
+				left: 0;
+				border: 0;
+			}
+
+			a {
+				display: block;
+				position: relative;
+				height: 310px;
+				width: 400px;
+				overflow: hidden;
+				color: $color_2;
+				text-decoration: none;
+			}
+
+			h3 {
+				margin-top: 12px;
+			}
+		}
+	}
+}
+
+#aboutme {
+	margin-top: 50px;
+
+	article {
+		padding: 10px;
+		margin: 10px 0;
+		font-size: 20px;
+
+		p {
+			color: $color_2;
+		}
+	}
+
+	h3 {
+		text-align: center;
+	}
+
+	.skills {
+		display: flex;
+		justify-content: space-evenly;
+
+		li {
+			list-style: none;
+		}
+	}
+}
+
+#contact {
+	margin-top: 30px;
+
+	.submit {
+		text-align: center;
+	}
+}
+
+footer {
+	background-color: $background-color_2;
+	padding: 20px;
+	width: 80%;
+	margin: 0 auto;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+
+	p {
+		text-align: center;
+		padding: 10px;
+	}
+}
+
+.social-network {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	a {
+		text-decoration: none;
+		font-size: 3em;
+		color: $color_1;
+	}
+}
+
+@media (max-width: 768px) {
+	body {
+		background-position: right;
+	}
+
+	header {
+		min-height: 0vh;
+	}
+
+	nav.navbar-fixed {
+		width: 100%;
+	}
+
+	nav {
+		ul.list-unstyled {
+			position: absolute;
+			top: 60px;
+			right: 0;
+			background: #333;
+			flex-direction: column;
+			width: 100%;
+			display: none;
+
+			li {
+				margin: 15px 0;
+				text-align: center;
+			}
+		}
+
+		ul.list-unstyled.active {
+			display: flex;
+		}
+	}
+
+	.hamburger {
+		display: block;
+	}
+
+	section.title {
+		top: 160px;
+
+		img.profile {
+			width: 200px;
+			height: 200px;
+		}
+
+		.title-name {
+			font-size: 8px;
+
+			button {
+				background-color: transparent;
+			}
+		}
+	}
+
+	h1 {
+		font-size: 3em;
+	}
+
+	main section {
+		padding: 0;
+	}
+
+	#portfolio {
+		font-size: 1em;
+		width: 100%;
+		margin-top: 100px;
+
+		legend {
+			font-size: 30px;
+		}
+
+		ul.hover_block {
+			justify-content: center;
+			padding: 0;
+
+			li {
+				margin: 10px;
+				padding: 10px;
+				width: 100%;
+				background-color: transparent;
+
+				img,
+				a {
+					height: 30vh;
+					width: 100%;
+				}
+			}
+		}
+	}
+
+	#aboutme {
+		font-size: 1em;
+		margin: 0;
+
+		legend {
+			font-size: 30px;
+		}
+
+		section {
+			flex-direction: column;
+
+			div {
+				text-align: center;
+
+				ul {
+					padding: 0;
+
+					img {
+						width: 90px;
+						height: 90px;
+					}
+				}
+			}
+		}
+	}
+
+	#contact {
+		font-size: 1em;
+
+		fieldset.contact_user {
+			width: 100%;
+
+			legend {
+				font-size: 30px;
+			}
+			
+			button {
+				width: 100%;
+			}
+		}
+	}
+
+	fieldset {
+		width: 95%;
+		padding: 15px;
+		max-width: 100%;
+		border: none;
+	}
+
+	footer {
+		width: 100%;
+		border: none;
+
+		.social-network {
+			justify-content: center;
+		}
+	}
+}

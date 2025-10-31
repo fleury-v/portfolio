@@ -1,0 +1,244 @@
+/* @import url('https://fonts.googleapis.com/css?family=Lato'); */
+@import url('https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap');
+
+$background-color: #333;
+$color: white;
+
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style-type: none;
+  overflow-x: hidden;
+}
+
+body {
+  background-image: url('../img/scuba-diver.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: "Sen", sans-serif;
+  font-style: normal;
+}
+
+/*Header*/
+header {
+  min-height: 90vh;
+
+  nav.navbar-fixed {
+    background: $background-color;
+    color: $color;
+    height: 60px;
+    width: 100%;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    // transition: all 0.3s ease-out;
+    display: flex;
+    justify-content: space-between;
+
+    .container {
+      width: 80%;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .logo {
+        font-size: 20px;
+        font-weight: 700;
+      }
+
+      ul {
+        display: flex;
+        // align-items: center;
+
+        li {
+          padding: 20px;
+
+          a {
+            color: $color;
+            font-size: 16px;
+          }
+        }
+      }
+
+      // Icone hamburger
+      .hamb {
+        display: none;
+        cursor: pointer;
+        font-size: 2em;
+
+        // .fa-sharp.fa-solid.fa-bars {
+        //   height: 13px;
+        //   width: 35px;
+        //   background: white;
+        //   transition: 0.3s;
+        //   color: #333;
+        //   padding: 10px;
+        //   border-radius: 5px;
+        //   font-size: 20px;
+        // }
+      }
+    }
+
+  }
+
+  section.intro {
+    position: relative;
+    top: 226px;
+
+    img.profile {
+      display: block;
+      margin: 0 auto;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid white;
+      box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    h1,
+    span.ligne,
+    h2 {
+      text-align: center;
+      color: white;
+      font-size: 1.9em;
+    }
+
+    h1 {
+      font-size: 7em;
+      margin-bottom: 20px;
+      font-weight: 800;
+      text-transform: capitalize;
+    }
+
+    span.ligne {
+      display: block;
+      height: 2px;
+      background-color: $color;
+      width: 20%;
+      margin: 20px auto;
+    }
+  }
+}
+
+/* Main */
+main {
+  min-height: 100vh;
+
+  section {
+    padding: 100px 0;
+
+    fieldset {
+      margin: 0 auto;
+      width: 80%;
+
+      legend {
+        background-color: $color;
+        color: rgb(10, 9, 9);
+        font-size: 3em;
+      }
+    }
+  }
+
+  #portfolio,
+  #aboutme,
+  #contact {
+    margin-top: 140px;
+
+    ul.gallery {
+      display: flex;
+      flex-flow: row wrap;
+      justify-content: space-evenly;
+
+      li {
+        float: left;
+        background-color: whitesmoke;
+        padding: 25px;
+        margin: 20px;
+        position: relative;
+
+        a {
+          display: block;
+          position: relative;
+          height: 310px;
+          width: 400px;
+          overflow: hidden;
+
+          img {
+          display: block;
+          position: relative;
+          height: 310px;
+          width: 400px;
+          overflow: hidden;
+          }
+        }
+      }
+    }
+  }
+
+  .deux div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 50px;
+
+    article {
+      width: 300px;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 20px;
+    }
+
+
+  }
+
+
+}
+
+
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+
+  body {
+    background-position: right;
+  }
+
+  nav ul {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #333;
+    flex-direction: column;
+    width: 100%;
+    display: none;
+
+    li {
+      text-align: center;
+      margin: 15px 0;
+    }
+
+    nav ul.active {
+      display: flex;
+    }
+
+    // section.intro {
+    //   top: 100px;
+
+    //   h1 {
+    //     font-size: 40px;
+    //   }
+    // }
+  }
+
+  .hamb {
+    display: block;
+    // padding-right: 20px;
+  }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <title> Fleury VUADIAMBO-Portfolio </title>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar-fixed">
+      <div class="container">
+        <div class="logo">f.vuadiambo</div>
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#aboutme">Qui suis-je ?</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamb" onclick="toggleMenu()">
+          <i class="fa-sharp fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <section class="intro">
+      <img src="assets/img/profile.png" alt="profile" class="profile">
+      <h1>Fleury VUADIAMBO</h1>
+      <span class="ligne"></span>
+      <h2>Développeur Front-end </h2>
+      <h2> Formateur digital </h2>
+    </section>
+  </header>
+
+  <main>
+    <section id="portfolio">
+      <fieldset>
+        <legend> Portfolio </legend>
+        <ul class="gallery">
+          <li>
+            <h3>Projet1</h3> <a href="#"><img src="assets/img/cake.png">1. Lorem ipsum dolor sit, amet consectetur
+              adipisicing elit. Veritatis sed</a>
+          </li>
+          <li>
+            <h3>Projet2</h3> <a href="#"><img src="assets/img/circus.png"> 2. Lorem ipsum dolor sit, amet consectetur
+              adipisicing elit. Veritatis sed </a>
+          </li>
+          <li>
+            <h3>Projet3</h3> <a href="#"><img src="assets/img/game.png">3. Lorem ipsum dolor sit, amet consectetur
+              adipisicing elit. Veritatis sed</a>
+          </li>
+          <li>
+            <h3>Projet4</h3> <a href="#"><img src="assets/img/safe.png">4. Lorem ipsum dolor sit, amet consectetur
+              adipisicing elit. Veritatis sed</a>
+          </li>
+          <li>
+            <h3>Projet5</h3> <a href="#"><img src="assets/img/submarine.png"> 5. Lorem ipsum dolor sit, amet consectetur
+              adipisicing elit. Veritatis sed</a>
+          </li>
+        </ul>
+      </fieldset>
+    </section>
+
+    <section id="aboutme">
+      <fieldset>
+        <legend> Compétences </legend>
+        <div>
+          <article>
+            <h3>Formation</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+              tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+              quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+              consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+              cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+              proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet,
+              consectetur adipisicing elit, sed do eiusmod.</p>
+          </article>
+          <article>
+            <h3>Expérience</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+              tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+              quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+              consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+              cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+              proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+              tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+              quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+          </article>
+        </div>
+      </fieldset>
+    </section>
+
+    <section id="contact">
+      <!-- A terminer -->
+    </section>
+  </main>
+
+  <footer>
+    <!-- A terminer -->
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector("nav ul").classList.toggle("active");
+
+      // On change l’icône (hamburger ↔ croix)
+      const icon = document.querySelector(".hamb i");
+      icon.classList.toggle("fa-bars");
+      icon.classList.toggle("fa-xmark");
+    }
+  </script>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
